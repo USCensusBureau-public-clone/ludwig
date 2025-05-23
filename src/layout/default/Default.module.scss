@@ -1,0 +1,21 @@
+.sider {
+  // overflow  : auto;
+  height    : 100vh;
+  position  : sticky !important;
+  z-index   : 2;
+  left      : 0;
+  top       : 0;
+  bottom    : 0;
+  box-shadow: 0px 4px 8px 0px rgba(2, 2, 3, 0.16);
+
+  :global {
+    .ant-layout-sider-children {
+      display       : flex;
+      flex-direction: column;
+    }
+  }
+}
+
+.content {
+  padding: 12px
+}

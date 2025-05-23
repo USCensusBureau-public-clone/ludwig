@@ -1,0 +1,176 @@
+[
+  {
+      "docstring": {
+          "description": "Find the name matching informaiton for a record",
+          "params": [
+              {
+                  "description": "A row of a dictionary or element",
+                  "name": "x",
+                  "type": "dict"
+              }
+          ],
+          "return": {
+              "return_description": "The JSONB of the name_matching_info for the record",
+              "type": "dict"
+          }
+      },
+      "function_name": "create_address_matching_info",
+      "insert_text": "file:raiden_functions/business_frame/create_address_matching_info.py#create_address_matching_info"
+  },
+  {
+      "docstring": {
+          "description": "Find the name matching informaiton for a record",
+          "params": [
+              {
+                  "description": "A row of a dictionary or element",
+                  "name": "x",
+                  "type": "dict"
+              }
+          ],
+          "return": {
+              "return_description": "The JSONB of the name_matching_info for the record",
+              "type": null
+          }
+      },
+      "function_name": "find_name_matching_info",
+      "insert_text": "file:raiden_functions/business_frame/create_name_matching_info.py#find_name_matching_info"
+  },
+  {
+      "docstring": {
+          "description": "Function to convert our CSVs to a JSON template",
+          "params": [
+              {
+                  "description": "Filepath to csv mapper file",
+                  "name": "mapping_file",
+                  "type": "str"
+              }
+          ],
+          "return": {
+              "return_description": "A nested jsons representation of the mapper csvfile",
+              "type": "dict"
+          }
+      },
+      "function_name": "create_rule_template",
+      "insert_text": "file:raiden_functions/create_rule_template.py#create_rule_template"
+  },
+  {
+      "docstring": {
+          "description": "Merge dataframe records",
+          "params": [
+              {
+                  "description": "",
+                  "name": "df_dict",
+                  "type": null
+              }
+          ],
+          "return": {
+              "return_description": "",
+              "type": null
+          }
+      },
+      "function_name": "clean_merge",
+      "insert_text": "file:raiden_functions/demo_frame/acs/acs_cleaning_rule.py#clean_merge"
+  },
+  {
+      "docstring": {
+          "description": "This is a little function to concatenate a list of dictionaries based on a key_value.  The output type\ncan be a list or pandas",
+          "params": [
+              {
+                  "description": "",
+                  "name": "dict_list",
+                  "type": "list"
+              },
+              {
+                  "description": "",
+                  "name": "value_key",
+                  "type": "str"
+              },
+              {
+                  "description": "",
+                  "name": "data_key",
+                  "type": "str"
+              },
+              {
+                  "description": "",
+                  "name": "output_type",
+                  "type": "str"
+              }
+          ],
+          "return": {
+              "return_description": "",
+              "type": null
+          }
+      },
+      "function_name": "concat_list_of_dicts",
+      "insert_text": "file:raiden_functions/generic/concat_list_of_dicts.py#concat_list_of_dicts"
+  },
+  {
+      "docstring": {
+          "description": "A function to create both the filled and fully defined dictionary",
+          "params": [
+              {
+                  "description": "the dictionary used outside the function, starting as a blank one",
+                  "name": "my_output",
+                  "type": "dict"
+              },
+              {
+                  "description": "the key in the key mapping file that shows the path to the record",
+                  "name": "vk",
+                  "type": "dict"
+              },
+              {
+                  "description": "the input value you want.  This will be data to fill the dictionary, or just a blank string otherwise",
+                  "name": "input_value",
+                  "type": null
+              }
+          ],
+          "return": {
+              "return_description": "",
+              "type": null
+          }
+      },
+      "function_name": "create_dict_value",
+      "insert_text": "file:raiden_functions/generic/df_json_converter.py#create_dict_value"
+  },
+  {
+      "docstring": {
+          "description": "this is the generic function used to format flat data into the JSON like format used",
+          "params": [
+              {
+                  "description": "",
+                  "name": "x",
+                  "type": null
+              },
+              {
+                  "description": "",
+                  "name": "vintage_configuration",
+                  "type": "dict"
+              }
+          ],
+          "return": {
+              "return_description": "",
+              "type": null
+          }
+      },
+      "function_name": "format_df",
+      "insert_text": "file:raiden_functions/generic/df_json_converter.py#format_df"
+  },
+  {
+      "docstring": {
+          "description": "Take an input mapper csv_file and parse each variable to make a nested json rule template.",
+          "params": [
+              {
+                  "description": "Filepath to the csv mapper",
+                  "name": "input_csv_mapper_file",
+                  "type": null
+              }
+          ],
+          "return": {
+              "return_description": "A json rule string",
+              "type": "str"
+          }
+      },
+      "function_name": "mapper_to_template_convert",
+      "insert_text": "file:raiden_functions/generic/mapper_to_template_converter.py#mapper_to_template_convert"
+  }
+]

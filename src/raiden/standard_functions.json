@@ -1,0 +1,206 @@
+[
+  {
+    "function_name": "mad97",
+    "docstring": {
+      "params": [
+        {
+          "name": "input_string",
+          "type": "string",
+          "description": "String to calculate mad97 value of"
+        }
+      ],
+      "description": "Calculates the mad97 of a string and return it."
+    }
+  },
+  {
+    "function_name": "get_doc_id",
+    "docstring": {
+      "params": [
+        {
+          "name": "input_string",
+          "type": "string",
+          "description": "String to calculate mad97 value of"
+        }
+      ],
+      "description": "Calculates the mad97 of a string and appends it to the end of the string."
+    }
+  },
+  {
+    "function_name": "length",
+    "docstring": {
+      "params": [
+        {
+          "name": "target",
+          "type": "object",
+          "description": "The subject of the length check"
+        }
+      ],
+      "description": "Returns the length of an object."
+    }
+  },
+  {
+    "function_name": "rpad",
+    "docstring": {
+      "params": [
+        {
+          "name": "string",
+          "type": "string",
+          "description": "The string to be padded"
+        },
+        {
+          "name": "length",
+          "type": "int",
+          "description": "The new target length"
+        },
+        {
+          "name": "pad_string",
+          "type": "string",
+          "description": "The string to be used for padding"
+        }
+      ],
+      "description": "Right pads a string to a given length with given characters."
+    }
+  },
+  {
+    "function_name": "lpad",
+    "docstring": {
+      "params": [
+        {
+          "name": "string",
+          "type": "string",
+          "description": "The string to be padded"
+        },
+        {
+          "name": "length",
+          "type": "int",
+          "description": "The new target length"
+        },
+        {
+          "name": "pad_string",
+          "type": "string",
+          "description": "The string to be used for padding"
+        }
+      ],
+      "description": "Left pads a string to a given length with given characters."
+    }
+  },
+  {
+    "function_name": "filter",
+    "docstring": {
+      "params": [
+        {
+          "name": "input",
+          "type": "list",
+          "description": "A list of objects to search"
+        },
+        {
+          "name": "contain",
+          "type": "object",
+          "description": "The object to search for"
+        }
+      ],
+      "description": "Return a list of references to objects that contain the indicated subobject"
+    }
+  },
+  {
+    "function_name": "append",
+    "docstring": {
+      "params": [
+        {
+          "name": "source_array",
+          "type": "list",
+          "description": "The list to be added to"
+        },
+        {
+          "name": "item",
+          "type": "object",
+          "description": "The item to add to source_array"
+        }
+      ],
+      "description": "Adds an item to a list."
+    }
+  },
+  {
+    "function_name": "append_all",
+    "docstring": {
+      "params": [
+        {
+          "name": "source_array",
+          "type": "list",
+          "description": "The list to be added to"
+        },
+        {
+          "name": "append_array",
+          "type": "list",
+          "description": "The list of items to to add to source_array"
+        }
+      ],
+      "description": "Adds a list of items to a list."
+    }
+  },
+  {
+    "function_name": "now",
+    "docstring": {
+      "params": [],
+      "description": "Returns the current timestamp."
+    }
+  },
+  {
+    "function_name": "uuid",
+    "docstring": {
+      "params": [],
+      "description": "Returns a random uuid string."
+    }
+  },
+  {
+    "function_name": "timedelta",
+    "docstring": {
+      "params": [
+        {
+          "name": "unit",
+          "type": "string",
+          "description": "Unit of the timedelta, either weeks, days, or hours"
+        },
+        {
+          "name": "count",
+          "type": "int",
+          "description": "The number of units in the timedelta"
+        }
+      ],
+      "description": "Returns a timedelta equivalent to count number of units."
+    }
+  },
+  {
+    "function_name": "default",
+    "docstring": {
+      "params": [],
+      "description": "Take a list of parameter and return the first not None value. (return None if all value are None)."
+    }
+  },
+  {
+    "function_name": "as_number",
+    "docstring": {
+      "params": [
+        {
+          "name": "string",
+          "type": "string",
+          "description": "String variable to cast to float"
+        }
+      ],
+      "description": "Take a input and convert to number (either string for variable $_)"
+    }
+  },
+  {
+    "function_name": "as_string",
+    "docstring": {
+      "params": [
+        {
+          "name": "number",
+          "type": "float",
+          "description": "Float/int variable to cast to string"
+        }
+      ],
+      "description": "Take a input and convert to string (either float for variable $_)"
+    }
+  }
+]

@@ -1,0 +1,20 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Ludwig
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: John
+    family-names: Cuffe
+    email: john.cuffe@census.gov
+  - {}
+  - given-names: Andrew
+    family-names: Li
+  - given-names: Sothiara
+    family-names: Em
+version: '0.1'
+date-released: '2025-04-04'

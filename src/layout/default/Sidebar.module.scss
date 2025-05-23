@@ -1,0 +1,14 @@
+.navigationMenu {
+  border-inline-end: medium none !important;
+
+  :global {
+    .ant-menu-item {
+      margin: 0 0 4px 0 !important;
+      width : 100% !important;
+    }
+  }
+}
+
+.paddingAround {
+  padding: 2px 6px 6px 6px
+}

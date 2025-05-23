@@ -1,0 +1,16 @@
+.narrowFooter {
+  :global {
+    .ant-table-footer {
+      padding: 0px 0px !important;
+    }
+  }
+}
+
+.nestedTableFix {
+  :global {
+     .ant-spin-container .ant-table.ant-table-middle {
+      margin-block: 0px !important;
+      margin-inline: 0px !important;
+    }
+  }
+}
